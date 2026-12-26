@@ -18,6 +18,8 @@ iOS ve Android için Unity ile geliştirilen 3D liman ve gemi yükleme simülasy
 | ![Liman](images/2-port.jpg) | ![Harita](images/5-map.jpg) |
 | **Gemiler** | **Filo** |
 | ![Gemiler](images/6-ships.jpg) | ![Filo](images/7-fleet.jpg) |
+| **Oyunun başı: eski aile limanı** | **Yük boşaltma** |
+| ![Eski liman](images/3-old-port.jpg) | ![Yük boşaltma](images/4-visitor.jpg) |
 
 ## Özellikler
 
